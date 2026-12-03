@@ -2,6 +2,8 @@
 
 A responsive real estate website for browsing homes to buy or rent, built with HTML, CSS and vanilla JavaScript.
 
+**[View the live site](https://shaknarizath.github.io/Real-Estate-Website/)**
+
 ![Wealthome home page](assets/images/screenshot.jpg)
 
 ## Features
