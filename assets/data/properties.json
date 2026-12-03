@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "Maple Ridge Family Home",
+    "status": "buy",
+    "type": "house",
+    "price": 710000,
+    "address": "1901 Thornridge Cir. Shiloh, Hawaii 81063",
+    "beds": 3,
+    "baths": 2,
+    "area": 1430,
+    "isNew": true,
+    "image": "./assets/images/property-1.jpg",
+    "description": "A warm timber home set among trees, with large windows and a welcoming porch for quiet evenings.",
+    "features": [
+      "Fireplace",
+      "Covered porch",
+      "Garden",
+      "Garage"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Westview Garden Villa",
+    "status": "buy",
+    "type": "villa",
+    "price": 1250000,
+    "address": "2972 Westheimer Rd. Santa Ana, Illinois 85486",
+    "beds": 5,
+    "baths": 4,
+    "area": 3200,
+    "isNew": false,
+    "image": "./assets/images/property-2.jpg",
+    "description": "A bright modern villa with open living spaces that lead straight out to a private pool.",
+    "features": [
+      "Private pool",
+      "Roof terrace",
+      "Smart home",
+      "Double garage"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Thornridge Townhome",
+    "status": "buy",
+    "type": "townhome",
+    "price": 475000,
+    "address": "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+    "beds": 3,
+    "baths": 2,
+    "area": 1640,
+    "isNew": false,
+    "image": "./assets/images/property-3.jpg",
+    "description": "A contemporary townhome with floor-to-ceiling glass and a leafy deck under a mature tree.",
+    "features": [
+      "Deck",
+      "Open-plan kitchen",
+      "Solar panels",
+      "Off-street parking"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Parker Road Apartment",
+    "status": "rent",
+    "type": "apartment",
+    "price": 1850,
+    "address": "4140 Parker Rd. Allentown, New Mexico 31134",
+    "beds": 1,
+    "baths": 1,
+    "area": 860,
+    "isNew": false,
+    "image": "./assets/images/property-4.jpg",
+    "description": "A compact, easy-to-keep apartment in a green residential block, ideal for one person or a couple.",
+    "features": [
+      "Shared garden",
+      "Balcony",
+      "Pet friendly",
+      "Bike storage"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Ash Drive Estate",
+    "status": "buy",
+    "type": "villa",
+    "price": 2150000,
+    "address": "2715 Ash Dr. San Jose, South Dakota 83475",
+    "beds": 6,
+    "baths": 5,
+    "area": 4850,
+    "isNew": false,
+    "image": "./assets/images/property-5.jpg",
+    "description": "A spacious estate with landscaped gardens, evening lighting and plenty of room to entertain.",
+    "features": [
+      "Landscaped garden",
+      "Home office",
+      "24/7 security",
+      "Triple garage"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Gray Street Victorian",
+    "status": "rent",
+    "type": "house",
+    "price": 2400,
+    "address": "3517 W. Gray St. Utica, Pennsylvania 57867",
+    "beds": 4,
+    "baths": 2,
+    "area": 1950,
+    "isNew": false,
+    "image": "./assets/images/property-6.jpg",
+    "description": "A characterful Victorian house with period details, tall windows and a covered front entrance.",
+    "features": [
+      "Period features",
+      "Bay windows",
+      "Front porch",
+      "Basement storage"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Willow Court Bungalow",
+    "status": "buy",
+    "type": "bungalow",
+    "price": 389000,
+    "address": "3891 Ranchview Dr. Richardson, California 62639",
+    "beds": 3,
+    "baths": 2,
+    "area": 1380,
+    "isNew": false,
+    "image": "./assets/images/property-7.jpg",
+    "description": "A single-storey bungalow with a flowering front garden and a relaxed, comfortable layout.",
+    "features": [
+      "Front garden",
+      "Porch",
+      "Renovated kitchen",
+      "Driveway"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Washington Avenue House",
+    "status": "rent",
+    "type": "house",
+    "price": 2600,
+    "address": "4517 Washington Ave. Manchester, Kentucky 39495",
+    "beds": 4,
+    "baths": 3,
+    "area": 2100,
+    "isNew": false,
+    "image": "./assets/images/property-8.jpg",
+    "description": "A cheerful red-roofed family house with generous rooms and wide open views.",
+    "features": [
+      "Large yard",
+      "Open views",
+      "Utility room",
+      "Parking"
+    ]
+  }
+]

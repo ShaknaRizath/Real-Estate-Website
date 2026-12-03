@@ -8,9 +8,9 @@
     primary meta tags
      -->
 
-    <title>Shellahome</title>
-    <meta name="title" content="Shellahome">
-    <meta name="description" content="This is a realestate website devloped by Shaknacodes">
+    <title>Wealthome | Homes to buy and rent</title>
+    <meta name="title" content="Wealthome">
+    <meta name="description" content="Wealthome is a real estate website for browsing homes to buy or rent. Developed by Shaknacodes.">
     
     <!--
     favicon 
@@ -37,7 +37,7 @@ custom css link
 custom js link
 -->
 
-<script src="./assets/js/script.js" defer></script>
+<script type="module" src="./assets/js/script.js"></script>
 
 <!--
 preload image
@@ -52,8 +52,8 @@ preload image
 <header class="header" data-header>
  <div class="container">
 
-    <a href="#" class="logo">
-        <img src="./assets/images/logo.png" width="190" height="28"alt="Shellahome">
+    <a href="#home" class="logo">
+        <img src="./assets/images/logo.png" width="190" height="28"alt="Wealthome">
     </a>
 
     <nav class="navbar" data-navbar>
@@ -61,32 +61,31 @@ preload image
         <ul class="navbar-list">
 
           <li>
-            <a href="#" class="navbar-link label-medium active">Home</a>
+            <a href="#home" class="navbar-link label-medium active">Home</a>
           </li>
           <li>
-            <a href="#" class="navbar-link label-medium">Rent</a>
+            <a href="./?want-to=rent#properties" data-status-link="rent" class="navbar-link label-medium">Rent</a>
           </li>
           <li>
-            <a href="#" class="navbar-link label-medium">Sell</a>
+            <a href="#contact" data-topic-link="sell" class="navbar-link label-medium">Sell</a>
           </li>
           <li>
-            <a href="#" class="navbar-link label-medium">Buy</a>
+            <a href="./?want-to=buy#properties" data-status-link="buy" class="navbar-link label-medium">Buy</a>
           </li>
           <li>
-            <a href="#" class="navbar-link label-medium">About</a>
+            <a href="#about" class="navbar-link label-medium">About</a>
           </li>
 
         </ul>
 
         <div class="navbar-wrapper">
-            <a href="#" class="btn-link label-medium">Login</a>
 
-            <a href="#" class="btn btn-fill label-medium">Get Started</a>
+            <a href="#properties" class="btn btn-fill label-medium">Browse homes</a>
         </div>
 
     </nav>
 
-    <button class="nav-toggle-btn icon-btn" aria-label="toggle navbar" data-nav-toggler>
+    <button class="nav-toggle-btn icon-btn" aria-label="toggle navbar" aria-expanded="false" data-nav-toggler>
         <span class="material-symbols-rounded open" aria-hidden="true">menu</span>
 
         <span class="material-symbols-rounded close" aria-hidden="true">close</span>
@@ -108,7 +107,7 @@ preload image
         #HERO
            -->
 
-           <section class="hero">
+           <section class="hero" id="home">
             <div class="container">
 
                 <div class="hero-content">
@@ -120,14 +119,14 @@ preload image
                      until you find a place that feels like home.
                     </p>
 
-                    <form action="./" method=get"" class="search-bar">
+                    <form action="./" method="get" class="search-bar" data-search-form>
 
                         <label class="search-item">
                             <span class="label-medium label">Want to</span>
 
                             <select name="want-to" class="search-item-field body-medium">
-                                <option value="buy" selected>Buy</option>
-                                <option value="sell">Sell</option>
+                                <option value="any" selected>Any</option>
+                                <option value="buy">Buy</option>
                                 <option value="rent">Rent</option>
                             </select>
 
@@ -141,12 +140,11 @@ preload image
 
                             <select name="property-type" class="search-item-field body-medium">
                                 <option value="any" selected>Any</option>
-                                <option value="houses">Houses</option>
-                                <option value="apartments">Apartments</option>
+                                <option value="house">Houses</option>
+                                <option value="apartment">Apartments</option>
                                 <option value="villa">Villa</option>
                                 <option value="townhome">Townhome</option>
                                 <option value="bungalow">Bungalow</option>
-                                <option value="loft">Loft</option>
                             </select>
 
 
@@ -190,514 +188,105 @@ preload image
            - #PROPERTY SECTION
            -->
 
-           <section class="section property" aria-labelledby="property-label">
+           <section class="section property" id="properties" aria-labelledby="property-label">
              <div class="container">
 
                  <div class="title-wrapper">
                    <div>
-                        <h2 class="section-title headline-small">Best home in your city</h2>
+                        <h2 class="section-title headline-small" id="property-label">Best homes in your city</h2>
 
  
                        <p class="section-text body-large">
-                          Lorem ipsum dolor sit amet consectetur. In quisque scelerisque eget id facilisis.
-                           Aliquam in libero egestas at.
+                          Browse hand-picked homes for sale and for rent, from compact apartments to spacious family villas.
                        </p>
                     </div>
                      
-                     <a href="#" class="btn btn-outline">
-                        <span class="label-medium">Explore more</span>
-
-                        <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
-                     </a>
-                     
 
                 </div>
 
-                <div class="property-list">
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-1.jpg" width="585" height="390" alt="COVA Home Realty"
-                                 class="img-cover">
-                            </figure>
-
-                            <span class="badge label-medium">New</span>
-
-                        
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
- 
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$710.68</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">COVA Home Realty</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                1901 Thornridge Cir. Shiloh, Hawaii 81063
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">3 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">2 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">1430 sqft </span>
-                                </div>
-
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-2.jpg" width="585" height="390" alt="Exit Realty"
-                                 class="img-cover">
-                            </figure>
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
-
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$630.44</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">Exit Realty</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                2972 Westheimer Rd. Santa Ana, Illinois 85486
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">5 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">4 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">1630 sqft </span>
-                                </div>
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-3.jpg" width="585" height="390" alt="The Real Estate Group"
-                                 class="img-cover">
-                            </figure>
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
-
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$475.22</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">The Real Estate Group</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                2118 Thornridge Cir. Syracuse, Connecticut 35624
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">8 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">5 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">1240 sqft </span>
-                                </div>
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-4.jpg" width="585" height="390" alt="757 Realty"
-                                 class="img-cover">
-                            </figure>
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
-
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$576.28</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">757 Realty</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                4140 Parker Rd. Allentown, New Mexico 31134
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">6 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">6 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">1260 sqft </span>
-                                </div>
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-5.jpg" width="585" height="390" alt="Beach Pros Realty Inc."
-                                 class="img-cover">
-                            </figure>
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
-
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$473.85</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">Beach Pros Realty Inc.</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                2715 Ash Dr. San Jose, South Dakota 83475
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">10 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">8 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">2350 sqft </span>
-                                </div>
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-6.jpg" width="585" height="390" alt="Keller Williams Elite Town Center"
-                                 class="img-cover">
-                            </figure>
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
-
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$105.55</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">Keller Williams Elite Town Center</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                3517 W. Gray St. Utica, Pennsylvania 57867
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">8 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">8 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">1950 sqft</span>
-                                </div>
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-7.jpg" width="585" height="390" alt="KAll Pros Real Estate"
-                                 class="img-cover">
-                            </figure>
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
-
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$739.65</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">All Pros Real Estate</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                3517 W. Gray St. Utica, Pennsylvania 57867
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">4 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">4 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">1580 sqft</span>
-                                </div>
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    <div class="card">
-                         
-                        <div class="card-banner">
-                             
-                            <figure class="img-holder" style="--width: 585; --height: 390;">
-                                <img src="./assets/images/property-8.jpg" width="585" height="390" alt="FIT Realty"
-                                 class="img-cover">
-                            </figure>
-
-                            <button class="icon-btn fav-btn" aria-label="add to favorite" data-toggle-btn>
-                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
-                            </button>
-
-                        </div> 
-
-                         <div class="card-content">
-
-                            <span class="title-large">$948.55</span> 
-
-                            <h3>
-                                <a href="#" class="title-small card-title">FIT Realty</a>
-                            </h3>
-
-                            <address class="body-medium card-text">
-                                4517 Washington Ave. Manchester, Kentucky 39495
-                            </address>
-
-                            <div class="card-meta-list">
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
-
-                                    <span class="meta-text label-medium">3 Bed</span>
-                                </div> 
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
-
-                                    <span class="meta-text label-medium">2 Bath</span>
-                                </div>
-
-                                
-
-                                <div class="meta-item">
-                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
-
-                                    <span class="meta-text label-medium">1120 sqft</span>
-                                </div>
-
-                            </div>
-
-                         </div>
-
-                    </div>
-
-
-
-                    
-                    
-
+                <div class="filter-bar">
+
+                    <p class="title-small result-count" role="status" data-result-count></p>
+
+                    <label class="filter-field">
+                        <span class="label-medium">Max price</span>
+                        <select class="body-medium" data-max-price></select>
+                    </label>
+
+                    <label class="filter-field">
+                        <span class="label-medium">Sort by</span>
+                        <select class="body-medium" data-sort>
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: low to high</option>
+                            <option value="price-high">Price: high to low</option>
+                            <option value="area">Largest first</option>
+                        </select>
+                    </label>
+
+                    <button type="button" class="btn btn-outline saved-toggle" aria-pressed="false" data-saved-toggle>
+                        <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
+                        <span class="label-medium">Saved (<span class="inline" data-saved-count>0</span>)</span>
+                    </button>
+
+                    <button type="button" class="text-btn label-medium" data-clear-filters>Clear filters</button>
 
                 </div>
-                                             
+
+                <div class="property-list" data-property-list>
+                    <p class="body-large">Loading homes...</p>
+                </div>
+
+                <template data-property-template>
+                    <div class="card">
+
+                        <div class="card-banner">
+
+                            <figure class="img-holder" style="--width: 585; --height: 390;">
+                                <img width="585" height="390" loading="lazy" alt="" class="img-cover" data-image>
+                            </figure>
+
+                            <span class="badge label-medium" data-badge>New</span>
+
+                            <button class="icon-btn fav-btn" aria-label="add to favorite" aria-pressed="false" data-toggle-btn>
+                                <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
+                            </button>
+
+                        </div>
+
+                        <div class="card-content">
+
+                            <span class="title-large" data-price></span>
+
+                            <h3>
+                                <a href="./" class="title-small card-title" data-title></a>
+                            </h3>
+
+                            <address class="body-medium card-text" data-address></address>
+
+                            <div class="card-meta-list">
+
+                                <div class="meta-item">
+                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
+                                    <span class="meta-text label-medium" data-beds></span>
+                                </div>
+
+                                <div class="meta-item">
+                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
+                                    <span class="meta-text label-medium" data-baths></span>
+                                </div>
+
+                                <div class="meta-item">
+                                    <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
+                                    <span class="meta-text label-medium" data-area></span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </template>
+
               </div>
            </section>
 
@@ -708,7 +297,7 @@ preload image
           #FEATURES
           -->
 
-            <section class="section feature" aria-labelledby="feature-label">
+            <section class="section feature" id="about" aria-labelledby="feature-label">
                 <div class="container">
 
                     <figure class="feature-banner">
@@ -858,9 +447,11 @@ preload image
 
                     <div class="video-card">
 
-                        <button class="play-btn" aria-label="play video">
+                        <button type="button" class="play-btn" aria-label="start photo tour" data-tour-open>
                             <span class="material-symbols-rounded" aria-hidden="true">play_arrow</span>
                         </button>
+
+                        <p class="title-medium video-caption">Take a photo tour</p>
                     </div>
 
                 </div>
@@ -878,7 +469,7 @@ preload image
                             <p class="section-subtitle title-medium">Our Customers</p>
 
                             <h2 class="section-title headline-medium">
-                                We Help 1000+ Family Find Their True Home
+                                We Help 1000+ Families Find Their True Home
                             </h2>
 
                             <ul class="avatar-list">
@@ -922,19 +513,13 @@ preload image
                             </ul>
                         </div>
 
-                        <a href="#" class="btn btn-outline">
-                            <span class="label-medium">View All Stories</span>
-
-                            <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
-                        </a>
-
 
                     </div>
 
                     <ul class="story-list">
 
                         <li class="story-card" style="background-image: url('./assets/images/story-1.jpg')">
-                            <a href="#" class="overlay-content">
+                            <div class="overlay-content">
 
                                 <div>
                                     <h3 class="title-small">Chris Traeger</h3>
@@ -945,9 +530,8 @@ preload image
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
-                                        <span class="material-symbols-rounded" aria-hidden="true">star</span>
 
-                                        <data value="" class="title-small rating-text" value="5.0">5.0</data>
+                                        <data class="title-small rating-text" value="5.0">5.0</data>
                                     </div>
                                 </div>
 
@@ -958,12 +542,12 @@ preload image
 
 
 
-                            </a>
+                            </div>
 
                         </li>
 
                         <li class="story-card" style="background-image: url('./assets/images/story-2.jpg')">
-                            <a href="#" class="overlay-content">
+                            <div class="overlay-content">
 
                                 <div>
                                     <h3 class="title-small">Duke Silver</h3>
@@ -974,9 +558,8 @@ preload image
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
-                                        <span class="material-symbols-rounded" aria-hidden="true">star</span>
 
-                                        <data value="" class="title-small rating-text" value="5.0">5.0</data>
+                                        <data class="title-small rating-text" value="5.0">5.0</data>
                                     </div>
                                 </div>
 
@@ -987,12 +570,12 @@ preload image
 
 
 
-                            </a>
+                            </div>
 
                         </li>
 
                         <li class="story-card" style="background-image: url('./assets/images/story-3.jpg')">
-                            <a href="#" class="overlay-content">
+                            <div class="overlay-content">
 
                                 <div>
                                     <h3 class="title-small">Tsukasa Aoi</h3>
@@ -1003,9 +586,8 @@ preload image
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
-                                        <span class="material-symbols-rounded" aria-hidden="true">star</span>
 
-                                        <data value="" class="title-small rating-text" value="5.0">5.0</data>
+                                        <data class="title-small rating-text" value="5.0">5.0</data>
                                     </div>
                                 </div>
 
@@ -1016,12 +598,12 @@ preload image
 
 
 
-                            </a>
+                            </div>
 
                         </li>
 
                         <li class="story-card" style="background-image: url('./assets/images/story-4.jpg')">
-                            <a href="#" class="overlay-content">
+                            <div class="overlay-content">
 
                                 <div>
                                     <h3 class="title-small">Freida Varnes</h3>
@@ -1032,9 +614,8 @@ preload image
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
-                                        <span class="material-symbols-rounded" aria-hidden="true">star</span>
 
-                                        <data value="" class="title-small rating-text" value="5.0">5.0</data>
+                                        <data class="title-small rating-text" value="5.0">5.0</data>
                                     </div>
                                 </div>
 
@@ -1044,12 +625,12 @@ preload image
                                 </figure>
 
 
-                            </a>
+                            </div>
 
                         </li>
 
                         <li class="story-card" style="background-image: url('./assets/images/story-5.jpg')">
-                            <a href="#" class="overlay-content">
+                            <div class="overlay-content">
 
                                 <div>
                                     <h3 class="title-small">Carl Lorthner</h3>
@@ -1060,9 +641,8 @@ preload image
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
-                                        <span class="material-symbols-rounded" aria-hidden="true">star</span>
 
-                                        <data value="" class="title-small rating-text" value="5.0">5.0</data>
+                                        <data class="title-small rating-text" value="5.0">5.0</data>
                                     </div>
                                 </div>
 
@@ -1072,12 +652,12 @@ preload image
                                 </figure>
 
 
-                            </a>
+                            </div>
 
                         </li>
 
                         <li class="story-card" style="background-image: url('./assets/images/story-6.jpg')">
-                            <a href="#" class="overlay-content">
+                            <div class="overlay-content">
 
                                 <div>
                                     <h3 class="title-small">Marci Senter</h3>
@@ -1088,9 +668,8 @@ preload image
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
                                         <span class="material-symbols-rounded" aria-hidden="true">star</span>
-                                        <span class="material-symbols-rounded" aria-hidden="true">star</span>
 
-                                        <data value="" class="title-small rating-text" value="5.0">5.0</data>
+                                        <data class="title-small rating-text" value="5.0">5.0</data>
                                     </div>
                                 </div>
 
@@ -1100,7 +679,7 @@ preload image
                                 </figure>
 
 
-                            </a>
+                            </div>
 
                         </li>
 
@@ -1122,8 +701,90 @@ preload image
 
 
 
+    <!--
+             -#CONTACT
+             -->
+
+             <section class="section contact" id="contact" aria-labelledby="contact-label">
+                <div class="container">
+
+                    <div>
+                        <p class="section-subtitle title-medium">Contact Us</p>
+
+                        <h2 class="headline-medium" id="contact-label">Buying, renting or selling?</h2>
+
+                        <p class="body-large contact-text">
+                            Tell us what you are looking for, or book a viewing for a home you like.
+                        </p>
+                    </div>
+
+                    <form class="contact-form" novalidate data-contact-form>
+
+                        <label class="form-field">
+                            <span class="label-medium">Name</span>
+                            <input type="text" name="name" autocomplete="name" class="body-medium form-control">
+                            <span class="label-medium form-error" data-error aria-live="polite"></span>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-medium">Email</span>
+                            <input type="email" name="email" autocomplete="email" class="body-medium form-control">
+                            <span class="label-medium form-error" data-error aria-live="polite"></span>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-medium">I want to</span>
+                            <select name="topic" class="body-medium form-control">
+                                <option value="buy">Buy a home</option>
+                                <option value="rent">Rent a home</option>
+                                <option value="sell">Sell my home</option>
+                                <option value="viewing">Book a viewing</option>
+                            </select>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-medium">Message</span>
+                            <textarea name="message" rows="4" class="body-medium form-control"></textarea>
+                            <span class="label-medium form-error" data-error aria-live="polite"></span>
+                        </label>
+
+                        <button type="submit" class="btn btn-fill label-medium">Send message</button>
+
+                        <p class="body-medium form-status" role="status" data-form-status></p>
+
+                    </form>
+
+                </div>
+             </section>
+
     </article>
 </main>
+
+<dialog class="tour" aria-label="photo tour" data-tour>
+
+    <figure class="img-holder" style="--width: 585; --height: 390;">
+        <img src="./assets/images/property-1.jpg" width="585" height="390" alt="" class="img-cover" data-tour-image>
+    </figure>
+
+    <p class="title-small tour-caption" aria-live="polite" data-tour-caption></p>
+
+    <div class="tour-controls">
+        <button type="button" class="icon-btn" aria-label="previous photo" data-tour-previous>
+            <span class="material-symbols-rounded" aria-hidden="true">chevron_left</span>
+        </button>
+
+        <button type="button" class="icon-btn" aria-label="next photo" data-tour-next>
+            <span class="material-symbols-rounded" aria-hidden="true">chevron_right</span>
+        </button>
+
+        <a href="./" class="btn btn-fill label-medium" data-tour-link>View home</a>
+
+        <button type="button" class="icon-btn tour-close" aria-label="close photo tour" data-tour-close>
+            <span class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+    </div>
+
+</dialog>
 
 <!--
 #FOOTER
@@ -1135,13 +796,12 @@ preload image
         <div class="container">
 
             <div class="footer-brand">
-                <a href="#" class="logo">
-                    <img src="./assets/images/logo.png" width="190" height="28" alt="shellahome">
+                <a href="#home" class="logo">
+                    <img src="./assets/images/logo.png" width="190" height="28" alt="Wealthome">
                 </a>
 
                 <p class="body-medium footer-text">
-                    Lorem ipsum dolor sit amet consectetur. Non bibendum sit 
-                    non congue pharetra pulvinar leo. Sed ut amet ipsum.
+                    Helping you find a place that feels like home, whether you are buying or renting.
                 </p>
                 
 
@@ -1153,16 +813,16 @@ preload image
                 <ul class="footer-list">
 
                     <li>
-                        <a href="#" class="body-medium footer-link">Home</a>
+                        <a href="#home" class="body-medium footer-link">Home</a>
                     </li>
                     <li>
-                        <a href="#" class="body-medium footer-link">Buy</a>
+                        <a href="./?want-to=buy#properties" data-status-link="buy" class="body-medium footer-link">Buy</a>
                     </li>
                     <li>
-                        <a href="#" class="body-medium footer-link">Sell</a>
+                        <a href="#contact" data-topic-link="sell" class="body-medium footer-link">Sell</a>
                     </li>
                     <li>
-                        <a href="#" class="body-medium footer-link">Rent</a>
+                        <a href="./?want-to=rent#properties" data-status-link="rent" class="body-medium footer-link">Rent</a>
                     </li>
 
 
@@ -1177,16 +837,10 @@ preload image
                 <ul class="footer-list">
 
                     <li>
-                        <a href="#" class="body-medium footer-link">About us</a>
+                        <a href="#about" class="body-medium footer-link">About us</a>
                     </li>
                     <li>
-                        <a href="#" class="body-medium footer-link">Contact us</a>
-                    </li>
-                    <li>
-                        <a href="#" class="body-medium footer-link">Privacy Policy</a>
-                    </li>
-                    <li>
-                        <a href="#" class="body-medium footer-link">Terms & Conditions</a>
+                        <a href="#contact" class="body-medium footer-link">Contact us</a>
                     </li>
 
 
@@ -1201,7 +855,7 @@ preload image
                 <ul class="footer-list">
 
                     <li>
-                        <a href="#" class="body-medium footer-link">shakna@shellahome.com</a>
+                        <a href="mailto:hello@wealthome.example" class="body-medium footer-link">hello@wealthome.example</a>
                     </li>
                     
                     <li>
@@ -1210,28 +864,7 @@ preload image
 
                     <li>
                         
-                        <ul class="social-list">
-
-                            <li>
-                                <a href="#" class="social-link">
-                                    <img src="./assets/images/facebook.svg" alt="facebook" >
-                                </a>
-                            </li>
-
-                             <li>
-                                <a href="#" class="social-link">
-                                    <img src="./assets/images/twitter.svg" alt="twitter" >
-                                </a>
-                            </li>
-
-                             <li>
-                                <a href="#" class="social-link">
-                                    <img src="./assets/images/insta.svg" alt="instagram" >
-                                </a>
-                            </li>
-
-
-                        </ul>
+                        <a href="https://github.com/ShaknaRizath/Real-Estate-Website" class="body-medium footer-link">View source on GitHub</a>
 
                     </li>
 
@@ -1252,7 +885,7 @@ preload image
         <div class="container">
 
             <p class="copyright body-medium">
-                Copyright 2025 Shaknacodes
+                Copyright 2026 Shaknacodes
             </p>
 
  

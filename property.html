@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!--
+    primary meta tags
+     -->
+
+    <title>Property | Wealthome</title>
+    <meta name="title" content="Wealthome">
+    <meta name="description" content="Wealthome is a real estate website for browsing homes to buy or rent. Developed by Shaknacodes.">
+    
+    <!--
+    favicon 
+    -->
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+    <!--
+    google font link
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!--google icon link-->
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0" />
+
+<!--
+custom css link
+-->
+
+<link rel="stylesheet" href="./assets/css/style.css">
+
+<!--
+custom js link
+-->
+
+<script type="module" src="./assets/js/property.js"></script>
+
+<!--
+preload image
+-->
+
+</head>
+<body>
+
+<!--    
+-#HEADER
+-->
+<header class="header" data-header>
+ <div class="container">
+
+    <a href="./" class="logo">
+        <img src="./assets/images/logo.png" width="190" height="28"alt="Wealthome">
+    </a>
+
+    <nav class="navbar" data-navbar>
+
+        <ul class="navbar-list">
+
+          <li>
+            <a href="./" class="navbar-link label-medium">Home</a>
+          </li>
+          <li>
+            <a href="./?want-to=rent#properties" class="navbar-link label-medium">Rent</a>
+          </li>
+          <li>
+            <a href="./#contact" class="navbar-link label-medium">Sell</a>
+          </li>
+          <li>
+            <a href="./?want-to=buy#properties" class="navbar-link label-medium">Buy</a>
+          </li>
+          <li>
+            <a href="./#about" class="navbar-link label-medium">About</a>
+          </li>
+
+        </ul>
+
+        <div class="navbar-wrapper">
+
+            <a href="./#properties" class="btn btn-fill label-medium">Browse homes</a>
+        </div>
+
+    </nav>
+
+    <button class="nav-toggle-btn icon-btn" aria-label="toggle navbar" aria-expanded="false" data-nav-toggler>
+        <span class="material-symbols-rounded open" aria-hidden="true">menu</span>
+
+        <span class="material-symbols-rounded close" aria-hidden="true">close</span>
+
+    </button>
+
+
+
+
+  </div>
+</header>
+
+
+
+<main>
+
+    <article>
+
+        <section class="page-banner">
+            <div class="container">
+
+                <a href="./#properties" class="label-medium back-link">
+                    <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+                    All homes
+                </a>
+
+                <p class="title-medium" data-status></p>
+
+                <h1 class="headline-medium" data-title>Loading...</h1>
+
+                <address class="body-large" data-address></address>
+
+            </div>
+        </section>
+
+        <section class="section details" data-details hidden>
+            <div class="container">
+
+                <figure class="img-holder details-banner" style="--width: 585; --height: 390;">
+                    <img src="./assets/images/property-1.jpg" width="585" height="390" alt="" class="img-cover" data-image>
+                </figure>
+
+                <div class="details-content">
+
+                    <p class="headline-small" data-price></p>
+
+                    <div class="card-meta-list">
+
+                        <div class="meta-item">
+                            <span class="material-symbols-rounded meta-icon" aria-hidden="true">bed</span>
+                            <span class="meta-text label-medium" data-beds></span>
+                        </div>
+
+                        <div class="meta-item">
+                            <span class="material-symbols-rounded meta-icon" aria-hidden="true">bathtub</span>
+                            <span class="meta-text label-medium" data-baths></span>
+                        </div>
+
+                        <div class="meta-item">
+                            <span class="material-symbols-rounded meta-icon" aria-hidden="true">straighten</span>
+                            <span class="meta-text label-medium" data-area></span>
+                        </div>
+
+                    </div>
+
+                    <p class="body-large details-text" data-description></p>
+
+                    <ul class="feature-list" data-features></ul>
+
+                    <template data-feature-template>
+                        <li class="feature-item">
+                            <span class="material-symbols-rounded feature-icon" aria-hidden="true">check_circle</span>
+                            <span class="body-medium" data-feature></span>
+                        </li>
+                    </template>
+
+                    <div class="details-actions">
+                        <a href="./#contact" class="btn btn-fill label-medium" data-viewing>Book a viewing</a>
+
+                        <button type="button" class="btn btn-outline fav-toggle" aria-pressed="false" data-save>
+                            <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
+                            <span class="label-medium" data-save-label>Save home</span>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </article>
+</main>
+
+<!--
+#FOOTER
+-->
+
+
+<footer class="footer">
+    <div class="footer-top">
+        <div class="container">
+
+            <div class="footer-brand">
+                <a href="./" class="logo">
+                    <img src="./assets/images/logo.png" width="190" height="28" alt="Wealthome">
+                </a>
+
+                <p class="body-medium footer-text">
+                    Helping you find a place that feels like home, whether you are buying or renting.
+                </p>
+                
+
+            </div>
+
+            <nav class="footer-nav" aria-labelledby="nav-label-1">
+                <p class="title-small footer-list-title" id="nav-label-1">Quick link</p>
+
+                <ul class="footer-list">
+
+                    <li>
+                        <a href="./" class="body-medium footer-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="./?want-to=buy#properties" class="body-medium footer-link">Buy</a>
+                    </li>
+                    <li>
+                        <a href="./#contact" class="body-medium footer-link">Sell</a>
+                    </li>
+                    <li>
+                        <a href="./?want-to=rent#properties" class="body-medium footer-link">Rent</a>
+                    </li>
+
+
+                       
+                </ul>
+
+            </nav>
+
+            <nav class="footer-nav" aria-labelledby="nav-label-2">
+                <p class="title-small footer-list-title" id="nav-label-2">Support</p>
+
+                <ul class="footer-list">
+
+                    <li>
+                        <a href="./#about" class="body-medium footer-link">About us</a>
+                    </li>
+                    <li>
+                        <a href="./#contact" class="body-medium footer-link">Contact us</a>
+                    </li>
+
+
+                       
+                </ul>
+
+            </nav>
+
+            <nav class="footer-nav" aria-labelledby="nav-label-3">
+                <p class="title-small footer-list-title" id="nav-label-3">Get in touch</p>
+
+                <ul class="footer-list">
+
+                    <li>
+                        <a href="mailto:hello@wealthome.example" class="body-medium footer-link">hello@wealthome.example</a>
+                    </li>
+                    
+                    <li>
+                        <address class="address body-medium">4140 Parker Rd. Allentown, New Mexico 31134</address>
+                    </li>
+
+                    <li>
+                        
+                        <a href="https://github.com/ShaknaRizath/Real-Estate-Website" class="body-medium footer-link">View source on GitHub</a>
+
+                    </li>
+
+                    
+
+
+                       
+                </ul>
+
+            </nav>
+    
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <div class="container">
+
+            <p class="copyright body-medium">
+                Copyright 2026 Shaknacodes
+            </p>
+
+ 
+          
+
+
+        </div>
+    </div>
+
+</footer>
+
+</body>
+</html>
